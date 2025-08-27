@@ -1,0 +1,10 @@
+HTTP/1.1 200 OK
+Date: Tue, 26 Aug 2025 14:03:16 GMT
+Server: WSGIServer/0.2 CPython/3.11.13
+Content-Type: text/html; charset=utf-8
+X-Frame-Options: DENY
+Content-Length: 504
+X-Content-Type-Options: nosniff
+Referrer-Policy: same-origin
+Cross-Origin-Opener-Policy: same-origin
+
